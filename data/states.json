@@ -1,0 +1,41 @@
+{
+  "KA": {
+    "name": "Karnataka",
+    "hub": "Bengaluru",
+    "ttsLang": "kn-IN",
+    "cueLang": "en-IN",
+    "language": {
+      "phrases": [
+        { "kannada": "ನಮಸ್ಕಾರ", "translit": "Namaskara", "en": "Hello / Greetings" },
+        { "kannada": "ಹೇಗಿದ್ದೀರಾ?", "translit": "Hegiddira?", "en": "How are you?" },
+        { "kannada": "ಧನ್ಯವಾದಗಳು", "translit": "Dhanyavadagalu", "en": "Thank you" }
+      ]
+    },
+    "movement": {
+      "title": "Somana Kunitha & Stance Flow",
+      "cues": [
+        { "key": "1", "label": "Beat 1 — Center Guard" },
+        { "key": "2", "label": "Beat 2 — Left Step" },
+        { "key": "3", "label": "Beat 3 — Right Step" },
+        { "key": "4", "label": "Beat 4 — Finish Pose" }
+      ]
+    },
+    "music": {
+      "instrument": "Veena / Swaras",
+      "sequence": ["Sa", "Ri", "Ga", "Pa"]
+    },
+    "cooking": {
+      "dish": "Ragi Mudde",
+      "steps": [
+        { "label": "Boil water with a pinch of salt", "seconds": 15 },
+        { "label": "Stir in ragi flour on low heat", "seconds": 20 },
+        { "label": "Cover, steam, and roll smooth", "seconds": 15 }
+      ]
+    },
+    "farming": {
+      "gridSize": 3,
+      "crops": ["Ragi", "Pulses", "Turmeric"],
+      "rule": "Mix crops across rows for an intercropping bonus."
+    }
+  }
+}
